@@ -1,0 +1,25 @@
+{
+  "name": "testknowledge",
+  "version": "1.0.0",
+  "description": "商旅管理系统的测试知识沉淀平台。每期需求中发现的可复用测试经验、坑点、分析思路集中管理于此。",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "api": "node server.js",
+    "start": "concurrently \"node server.js\" \"vitepress dev --host 0.0.0.0\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

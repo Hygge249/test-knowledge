@@ -1,0 +1,150 @@
+[
+  {
+    "text": "按业务域",
+    "items": [
+      {
+        "text": "审批流",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-001 审批流匹配时 empDeptList.get(0) 在多部门记录下取到错误部门",
+            "link": "/by-domain/审批流/multi-dept-getfirst-trap",
+            "date": "2026-06-06",
+            "id": "KB-20260606-001"
+          },
+          {
+            "text": "KB-20260606-002 getModel() 模板分公司隔离查询导致绑定分公司的模板被过滤",
+            "link": "/by-domain/审批流/template-branch-isolation",
+            "date": "2026-06-06",
+            "id": "KB-20260606-002"
+          },
+          {
+            "text": "KB-20260606-003 多模板同时命中时 sort 相同导致 tiebreaker 不确定",
+            "link": "/by-domain/审批流/sort-tiebreaker-lost",
+            "date": "2026-06-06",
+            "id": "KB-20260606-003"
+          },
+          {
+            "text": "KB-20260606-004 替（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
+            "link": "/by-domain/审批流/agent-approve-submit-config",
+            "date": "2026-06-06",
+            "id": "KB-20260606-004"
+          }
+        ]
+      },
+      {
+        "text": "申请单",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-005 出差申请单测试需覆盖开关 × 业务线 × 前置/后置 × 免审批四维组合",
+            "link": "/by-domain/申请单/apply-model",
+            "date": "2026-06-06",
+            "id": "KB-20260606-005"
+          }
+        ]
+      },
+      {
+        "text": "企业配置",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-006 母子公司模型：Admin分公司与PT独立公司通过mapping_company_id关联，配置可继承、支付主体递归确定",
+            "link": "/by-domain/企业配置/subsidiary-model-three-flows",
+            "date": "2026-06-06",
+            "id": "KB-20260606-006"
+          }
+        ]
+      },
+      {
+        "text": "酒店",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260608-008 酒店下单注意选择可以退订的酒店",
+            "link": "/by-domain/酒店/酒店下单注意选择可以退订的酒店",
+            "date": "\"2026-06-08\"",
+            "id": "KB-20260608-008"
+          }
+        ]
+      },
+      {
+        "text": "机票",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-007 机票下单注意事项",
+            "link": "/by-domain/机票/air-order-notes",
+            "date": "\"2026-06-06\"",
+            "id": "KB-20260606-007"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "按知识类型",
+    "items": [
+      {
+        "text": "坑点",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-001 审批流匹配时 empDeptList.get(0) 在多部门记录下取到错误部门",
+            "link": "/by-domain/审批流/multi-dept-getfirst-trap",
+            "date": "2026-06-06",
+            "id": "KB-20260606-001"
+          },
+          {
+            "text": "KB-20260606-002 getModel() 模板分公司隔离查询导致绑定分公司的模板被过滤",
+            "link": "/by-domain/审批流/template-branch-isolation",
+            "date": "2026-06-06",
+            "id": "KB-20260606-002"
+          },
+          {
+            "text": "KB-20260606-003 多模板同时命中时 sort 相同导致 tiebreaker 不确定",
+            "link": "/by-domain/审批流/sort-tiebreaker-lost",
+            "date": "2026-06-06",
+            "id": "KB-20260606-003"
+          },
+          {
+            "text": "KB-20260606-007 机票下单注意事项",
+            "link": "/by-domain/机票/air-order-notes",
+            "date": "\"2026-06-06\"",
+            "id": "KB-20260606-007"
+          },
+          {
+            "text": "KB-20260608-008 酒店下单注意选择可以退订的酒店",
+            "link": "/by-domain/酒店/酒店下单注意选择可以退订的酒店",
+            "date": "\"2026-06-08\"",
+            "id": "KB-20260608-008"
+          }
+        ]
+      },
+      {
+        "text": "分析思路",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "KB-20260606-004 替（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
+            "link": "/by-domain/审批流/agent-approve-submit-config",
+            "date": "2026-06-06",
+            "id": "KB-20260606-004"
+          },
+          {
+            "text": "KB-20260606-005 出差申请单测试需覆盖开关 × 业务线 × 前置/后置 × 免审批四维组合",
+            "link": "/by-domain/申请单/apply-model",
+            "date": "2026-06-06",
+            "id": "KB-20260606-005"
+          },
+          {
+            "text": "KB-20260606-006 母子公司模型：Admin分公司与PT独立公司通过mapping_company_id关联，配置可继承、支付主体递归确定",
+            "link": "/by-domain/企业配置/subsidiary-model-three-flows",
+            "date": "2026-06-06",
+            "id": "KB-20260606-006"
+          }
+        ]
+      }
+    ]
+  }
+]
