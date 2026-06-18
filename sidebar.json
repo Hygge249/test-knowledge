@@ -25,7 +25,7 @@
             "id": "KB-20260606-003"
           },
           {
-            "text": "KB-20260606-004 替（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
+            "text": "KB-20260606-004 代订（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
             "link": "/by-domain/审批流/agent-approve-submit-config",
             "date": "2026-06-06",
             "id": "KB-20260606-004"
@@ -77,6 +77,12 @@
             "link": "/by-domain/机票/air-order-notes",
             "date": "\"2026-06-06\"",
             "id": "KB-20260606-007"
+          },
+          {
+            "text": "KB-20260610-009 \"补贴规则联动限制 — 场景决定模式/产品线/基数\"",
+            "link": "/by-domain/机票/补贴规则联动限制-—-场景决定模式产品线基数",
+            "date": "\"2026-06-10\"",
+            "id": "KB-20260610-009"
           }
         ]
       }
@@ -126,7 +132,7 @@
         "collapsed": true,
         "items": [
           {
-            "text": "KB-20260606-004 替（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
+            "text": "KB-20260606-004 代订（AGENT）模式下审批流匹配的员工ID由 applyApproveSubmit 配置决定",
             "link": "/by-domain/审批流/agent-approve-submit-config",
             "date": "2026-06-06",
             "id": "KB-20260606-004"
