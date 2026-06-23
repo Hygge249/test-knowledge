@@ -4,11 +4,12 @@
   "description": "商旅管理系统的测试知识沉淀平台。每期需求中发现的可复用测试经验、坑点、分析思路集中管理于此。",
   "main": "index.js",
   "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
+    "gen-sidebar": "node scripts/gen-sidebar.js",
+    "dev": "npm run gen-sidebar && vitepress dev",
+    "build": "npm run gen-sidebar && vitepress build",
     "preview": "vitepress preview",
     "api": "node server.js",
-    "start": "concurrently \"node server.js\" \"vitepress dev --host 0.0.0.0\""
+    "start": "npm run gen-sidebar && concurrently \"node server.js\" \"vitepress dev --host 0.0.0.0\""
   },
   "keywords": [],
   "author": "",

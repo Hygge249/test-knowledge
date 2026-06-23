@@ -41,6 +41,12 @@
             "link": "/by-domain/申请单/apply-model",
             "date": "2026-06-06",
             "id": "KB-20260606-005"
+          },
+          {
+            "text": "KB-20260623-011 \"人员配置了免审批后， 创建订单无需申请单\"",
+            "link": "/by-domain/申请单/人员配置了免审批后，-创建订单无需申请单",
+            "date": "",
+            "id": "KB-20260623-011"
           }
         ]
       },
@@ -53,6 +59,30 @@
             "link": "/by-domain/企业配置/subsidiary-model-three-flows",
             "date": "2026-06-06",
             "id": "KB-20260606-006"
+          }
+        ]
+      },
+      {
+        "text": "差标",
+        "collapsed": true,
+        "items": [
+          {
+            "text": " ",
+            "link": "/by-domain/差标/INDEX",
+            "date": "",
+            "id": ""
+          },
+          {
+            "text": "KB-20260623-001 差标模板优先级相同时的 tiebreaker — modifyTime DESC",
+            "link": "/by-domain/差标/KB-20260623-001",
+            "date": "2026-06-23",
+            "id": "KB-20260623-001"
+          },
+          {
+            "text": "KB-20260623-012 \"机票差标校验统一入口 checkTravelStandardAir\"",
+            "link": "/by-domain/差标/机票差标校验统一入口-checkTravelStandardAir",
+            "date": "\"2026-06-10\"",
+            "id": "KB-20260623-012"
           }
         ]
       },
@@ -100,6 +130,12 @@
             "link": "/by-domain/审批流/multi-dept-getfirst-trap",
             "date": "2026-06-06",
             "id": "KB-20260606-001"
+          },
+          {
+            "text": "KB-20260623-001 差标模板优先级相同时的 tiebreaker — modifyTime DESC",
+            "link": "/by-domain/差标/KB-20260623-001",
+            "date": "2026-06-23",
+            "id": "KB-20260623-001"
           },
           {
             "text": "KB-20260606-002 getModel() 模板分公司隔离查询导致绑定分公司的模板被过滤",

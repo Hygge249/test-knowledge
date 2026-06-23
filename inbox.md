@@ -13,6 +13,10 @@ const error = ref('')
 const detailFile = ref(null)
 const detailContent = ref('')
 const detailLoading = ref(false)
+const editingFile = ref(null)
+const editContent = ref('')
+const editLoading = ref(false)
+const editMsg = ref('')
 const domains = ['审批流', '申请单', '企业配置', '组织架构', '差标', '酒店', '机票', '火车', '用车', '财务', '未分类']
 const approveDomain = ref('')
 const approvingFile = ref(null)
@@ -39,6 +43,33 @@ async function viewDetail(file) {
   } catch (e) { detailContent.value = '加载失败: ' + e.message }
   finally { detailLoading.value = false }
 }
+
+async function startEdit(file) {
+  editingFile.value = file; editContent.value = ''; editLoading.value = true; editMsg.value = ''
+  try {
+    const res = await fetch(`${API}/api/inbox/read?file=${encodeURIComponent(file)}`)
+    if (!res.ok) throw new Error('读取失败')
+    editContent.value = (await res.json()).content
+  } catch (e) { editMsg.value = '加载失败: ' + e.message }
+  finally { editLoading.value = false }
+}
+
+async function doSave(file) {
+  editLoading.value = true; editMsg.value = ''
+  try {
+    const res = await fetch(`${API}/api/save`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ filePath: '_ai_inbox/' + file, content: editContent.value })
+    })
+    if (!res.ok) { const e = await res.json(); throw new Error(e.error) }
+    editMsg.value = '✅ 已保存'
+    setTimeout(() => { editingFile.value = null; loadList() }, 800)
+  } catch (e) { editMsg.value = '❌ 保存失败: ' + e.message }
+  finally { editLoading.value = false }
+}
+
+function cancelEdit() { editingFile.value = null; editMsg.value = '' }
 
 function startApprove(file, domain) { approvingFile.value = file; approveDomain.value = domain; approveMsg.value = '' }
 
@@ -96,6 +127,7 @@ onMounted(loadList)
   </div>
   <div class="actions">
     <button @click="viewDetail(c.file)" class="btn">{{ detailFile === c.file ? '收起详情' : '查看详情' }}</button>
+    <button @click="startEdit(c.file)" class="btn btn-edit">{{ editingFile === c.file ? '编辑中...' : '编辑' }}</button>
     <span v-if="approvingFile !== c.file"><button @click="startApprove(c.file, c.domain)" class="btn btn-approve">批准入库</button></span>
     <span v-if="approvingFile === c.file">
       <select v-model="approveDomain" class="domain-sel"><option v-for="d in domains" :key="d" :value="d">{{ d }}</option></select>
@@ -113,6 +145,15 @@ onMounted(loadList)
   <div v-if="detailFile === c.file" class="detail">
     <div v-if="detailLoading">加载中...</div>
     <pre v-if="!detailLoading" class="detail-pre">{{ detailContent }}</pre>
+  </div>
+  <div v-if="editingFile === c.file" class="edit-area">
+    <div v-if="editLoading">加载中...</div>
+    <textarea v-if="!editLoading" v-model="editContent" class="edit-textarea" rows="18"></textarea>
+    <div class="edit-actions">
+      <button @click="doSave(c.file)" :disabled="editLoading" class="btn btn-confirm">💾 保存</button>
+      <button @click="cancelEdit" class="btn btn-cancel">取消</button>
+      <span v-if="editMsg" class="edit-msg">{{ editMsg }}</span>
+    </div>
   </div>
 </div>
 
@@ -143,4 +184,10 @@ onMounted(loadList)
 .warn { font-size: 13px; color: #dc2626; }
 .detail { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--vp-c-divider); }
 .detail-pre { max-height: 400px; overflow: auto; font-size: 12px; padding: 10px; background: var(--vp-c-bg); border-radius: 6px; white-space: pre-wrap; }
+.edit-area { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--vp-c-divider); }
+.edit-textarea { width: 100%; font-family: monospace; font-size: 13px; padding: 10px; border: 1px solid var(--vp-c-divider); border-radius: 6px; background: var(--vp-c-bg); color: var(--vp-c-text-1); resize: vertical; line-height: 1.5; }
+.edit-actions { margin-top: 8px; display: flex; gap: 8px; align-items: center; }
+.edit-msg { font-size: 13px; }
+.btn-edit { border-color: #a78bfa; color: #7c3aed; }
+.btn-edit:hover { background: #f5f3ff; }
 </style>
